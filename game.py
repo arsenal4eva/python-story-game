@@ -551,7 +551,7 @@ def scene8():
                 print("CLICK.")
                 print()
                 sp("The ancient door opens.")
-
+                sp("Nothing really happens")
                 player["knowledge"] += 2
 
                 load()
